@@ -1,0 +1,11 @@
+<launch>
+  <!-- 第一只乌龟：命名空间 sim1，话题 /sim1/turtle1/cmd_vel -->
+  <group ns="sim1">
+    <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen" />
+  </group>
+
+  <!-- 第二只乌龟：命名空间 sim2，话题 /sim2/turtle1/cmd_vel -->
+  <group ns="sim2">
+    <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen" />
+  </group>
+</launch>

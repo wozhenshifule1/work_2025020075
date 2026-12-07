@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+a = int(input("First number: "))
+b = int(input("Second number: "))
+print("Sum:", a + b)
