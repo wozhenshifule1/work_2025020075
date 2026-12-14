@@ -79,7 +79,7 @@ catkin_install_python(PROGRAMS scripts/add_two_ints_server.py scripts/add_two_in
 ![截图3 运动前](images/task03_tf_before.jpg)
 ![截图4 运动后](images/task04_tf_after.jpg)
 
-用 `rosrun tf2_tools view_frames.py` 生成 `frames.pdf`，核对得到的 TF 树结构如下：
+用 `rosrun tf2_tools view_frames.py` 生成 `frames.pdf`，树图如下（同时保存为 `images/frames.png`）：
 
 ```
 odom → base_link → laser
@@ -87,7 +87,7 @@ odom → base_link → laser
                  → camera_link → camera_optical_frame
 ```
 
-> 注：原始 `frames.png` 树图由 `view_frames.py` 在 Ubuntu 本机生成（189 KB），未随本次分享数据导出；其结构已用上方文字完整给出，原件可从 `Week3.zip` 补充。
+![截图5 TF树](images/frames.png)
 
 从 `odom` 到 `camera_optical_frame` 依次经过 `odom → base_link → camera_link → camera_optical_frame`。车体运动只改变 `odom → base_link`；`base_link → camera_link → camera_optical_frame` 是由静态 TF 发布的固定安装关系，不随车体运动改变。树中每个子节点都只有一个父节点。
 
@@ -183,7 +183,7 @@ Week3/
 │   ├── task02_service_client.png
 │   ├── task03_tf_before.jpg
 │   ├── task04_tf_after.jpg
-│   ├── frames.png（从 Week3.zip 补充）
+│   ├── frames.png
 │   ├── task06_rviz_odom.jpg
 │   ├── task07_rviz_baselink.jpg
 │   ├── task08_gazebo_spawn.jpg
