@@ -1,0 +1,50 @@
+{
+  "A-B": {
+    "candidates": 996,
+    "kept": 508,
+    "rejected": 488,
+    "keep_rate": 0.51,
+    "disp_median": 7.755,
+    "disp_min": 0.0,
+    "disp_max": 568.9696464045035,
+    "disp_p25": 3.5915323831330097,
+    "disp_p75": 14.866068747318506
+  },
+  "A-C": {
+    "candidates": 996,
+    "kept": 428,
+    "rejected": 568,
+    "keep_rate": 0.4297,
+    "disp_median": 14.527,
+    "disp_min": 0.0,
+    "disp_max": 612.3947559094805,
+    "disp_p25": 2.5054570436511856,
+    "disp_p75": 48.870369960056045
+  },
+  "readback": {
+    "ab": {
+      "idx": [
+        2,
+        88
+      ],
+      "hamming_csv": 25,
+      "hamming_recalc": 25,
+      "pixel_ok": true
+    },
+    "ac": {
+      "idx": [
+        1,
+        199
+      ],
+      "hamming_csv": 19,
+      "hamming_recalc": 19,
+      "pixel_ok": true
+    }
+  },
+  "software": {
+    "python": "3.8.10",
+    "opencv": "4.2.0",
+    "numpy": "1.17.4",
+    "rosbags": "0.9.23"
+  }
+}

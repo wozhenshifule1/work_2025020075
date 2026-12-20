@@ -1,0 +1,36 @@
+{
+  "pair": "A-B",
+  "frame_index": {
+    "A": 162,
+    "B": 174
+  },
+  "frame_gap": 12,
+  "n_desA": 996,
+  "n_desB": 984,
+  "candidates": 996,
+  "kept": 508,
+  "rejected": 488,
+  "keep_rate": 0.51,
+  "kept_sample": {
+    "i": 2,
+    "j": 88,
+    "dist": 25,
+    "forward": 88,
+    "backward": 2,
+    "mutual": true
+  },
+  "rejected_sample": {
+    "i": 0,
+    "j": 127,
+    "dist": 30,
+    "forward": 127,
+    "backward": 13,
+    "mutual": false
+  },
+  "independent_check": {
+    "module": 25,
+    "independent": 25,
+    "equal": true
+  },
+  "note": "本机 Ubuntu 20.04 / OpenCV 4.2.0 / NumPy 1.17.4 实测。"
+}

@@ -1,0 +1,130 @@
+{
+  "bag": {
+    "filename": "project1_camera_loop.bag",
+    "sha256": "800e211820b4312325470c9653a8589960d1f41782dc99062a236a093c36ea1f",
+    "n_image": 1248,
+    "n_info": 1249,
+    "note": "原包由教师统一分发，不上传仓库；本地放置见 README。"
+  },
+  "software": {
+    "python": "3.8.10",
+    "opencv": "4.2.0",
+    "numpy": "1.17.4",
+    "rosbags": "0.9.23",
+    "orb": {
+      "nfeatures": 1000,
+      "WTA_K": 2,
+      "others": "default"
+    }
+  },
+  "frames": [
+    {
+      "label": "A",
+      "frame_index": 162,
+      "image": "images/frame_A.png",
+      "stamp_ns": 1797413041316726882,
+      "width": 640,
+      "height": 480,
+      "frame_id": "color0",
+      "K": [
+        [
+          573.6620483398438,
+          0.0,
+          326.9280090332031
+        ],
+        [
+          0.0,
+          573.2322998046875,
+          239.8734588623047
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "n_keypoints": 996,
+      "keypoints_image": "images/keypoints_A.png"
+    },
+    {
+      "label": "B",
+      "frame_index": 174,
+      "image": "images/frame_B.png",
+      "stamp_ns": 1797413042288473581,
+      "width": 640,
+      "height": 480,
+      "frame_id": "color0",
+      "K": [
+        [
+          573.6620483398438,
+          0.0,
+          326.9280090332031
+        ],
+        [
+          0.0,
+          573.2322998046875,
+          239.8734588623047
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "n_keypoints": 984,
+      "keypoints_image": "images/keypoints_B.png"
+    },
+    {
+      "label": "C",
+      "frame_index": 199,
+      "image": "images/frame_C.png",
+      "stamp_ns": 1797413044307722123,
+      "width": 640,
+      "height": 480,
+      "frame_id": "color0",
+      "K": [
+        [
+          573.6620483398438,
+          0.0,
+          326.9280090332031
+        ],
+        [
+          0.0,
+          573.2322998046875,
+          239.8734588623047
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "n_keypoints": 954,
+      "keypoints_image": "images/keypoints_C.png"
+    }
+  ]
+}
