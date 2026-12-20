@@ -29,7 +29,8 @@ def main():
     images, infos = [], []
     n_img = n_info = 0
     with AnyReader([bag], default_typestore=typestore) as r:
-        for conn, ts, raw in r.messages([IMG_TOPIC, INFO_TOPIC]):
+        conns = [c for c in r.connections if c.topic in (IMG_TOPIC, INFO_TOPIC)]
+        for conn, ts, raw in r.messages(conns):
             msg = r.deserialize(raw, conn.msgtype)
             if conn.topic == IMG_TOPIC:
                 n_img += 1
@@ -77,8 +78,8 @@ def main():
             'encoding': im.encoding,
             'frame_id': im.header.frame_id,
             'info_frame_id': info.header.frame_id,
-            'K': list(info.k),
-            'D': list(info.d),
+            'K': list(info.K),
+            'D': list(info.D),
             'distortion_model': info.distortion_model,
             'keypoints': len(kps),
             'software': {'opencv': cv2.__version__, 'numpy': np.__version__},

@@ -1,36 +1,30 @@
 {
   "pair": "A-B",
-  "frame_index": {
-    "A": 162,
-    "B": 174
-  },
-  "frame_gap": 12,
-  "n_desA": 996,
-  "n_desB": 984,
+  "frame_interval": 12,
   "candidates": 996,
   "kept": 508,
   "rejected": 488,
-  "keep_rate": 0.51,
-  "kept_sample": {
-    "i": 2,
-    "j": 88,
-    "dist": 25,
-    "forward": 88,
-    "backward": 2,
-    "mutual": true
+  "keep_rate": 0.5100401606425703,
+  "sample_kept": {
+    "idx_a": 2,
+    "idx_b": 88,
+    "idx_back": 2,
+    "hamming": 25,
+    "hamming_independent": 25,
+    "u_a": 341.0,
+    "v_a": 347.0,
+    "u_b": 343.0,
+    "v_b": 343.0
   },
-  "rejected_sample": {
-    "i": 0,
-    "j": 127,
-    "dist": 30,
-    "forward": 127,
-    "backward": 13,
-    "mutual": false
-  },
-  "independent_check": {
-    "module": 25,
-    "independent": 25,
-    "equal": true
-  },
-  "note": "本机 Ubuntu 20.04 / OpenCV 4.2.0 / NumPy 1.17.4 实测。"
+  "sample_rejected": {
+    "idx_a": 0,
+    "idx_b": 127,
+    "idx_back": 13,
+    "hamming": 30,
+    "hamming_independent": 30,
+    "u_a": 568.0,
+    "v_a": 315.0,
+    "u_b": 332.0,
+    "v_b": 322.0
+  }
 }

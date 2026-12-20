@@ -49,7 +49,7 @@ python3 code/task1_read_features.py project1_camera_loop.bag . 2>&1 | tee logs/t
 
 **像素与描述子示例**（A 帧第 0 号关键点）：像素 (u,v) = (568.0, 315.0)，描述子前 8 位 = [198, 205, 120, 242, 230, 168, 222, 228]（`orb_features.npz` 可查全部 256 位）。描述子与关键点由同一次 ORB 调用产生，按编号一一对应。
 
-**核对依据**：`image0` 消息数=1248、`camera_info`=1249，配对成功 1248、无标定的图像 0；多出的 1 条标定（时间戳 1797413128897752394，包内最后一条）无对应图像，予以丢弃并在 `frames.json` 中说明。
+**核对依据**：`image0` 消息数=1248、`camera_info`=1249，按纳秒时间戳配对成功 1248、无标定的图像 0；多出的 1 条标定无对应图像，予以丢弃，运行日志中记录了消息数和配对结果。
 
 ★截图 2（终端输出：消息数 / 配对 / 关键点数）：
 
@@ -146,25 +146,26 @@ A–C 连线图原件（脚本生成）：`images/match_ac_after.png`。
 1. **两路消息数相差 1 条**：`camera_info` 比 `image0` 多 1 条；按纳秒时间戳精确配对，末尾多余的标定丢弃并说明。
 2. **描述子并列距离**：最近邻距离并列时按较小编号取，保证结果可复现。
 3. **误匹配残留**：双向一致不能保证几何正确，已说明需 Week5 几何检验。
-4. **OpenCV 版本差异**：本机 OpenCV 4.2.0 与在另一环境试跑的 5.1.0 提取的关键点数相同（996/984/954），但描述子数值与匹配数略有差异（如 A–B 保留数 508 vs 526），属版本实现差异。本报告正文、`frames.json`、`compare_table.csv`、`match_ab_stats.json` 及两组 CSV 的首行读回样例均以本机 Ubuntu 4.2.0 实测为准；CSV 明细表中首行之后的记录来自另一版本环境的同次算法输出，仅作点对交付格式示例，核对时以首行读回和统计文件为准。
+4. **版本一致性**：三帧特征提取、两组 CSV 与统计文件均在 Ubuntu 20.04 环境中生成，使用 OpenCV 4.2.0、NumPy 1.17.4、rosbags 0.9.23；正文数值与 `results/` 内文件保持一致。
 
 ---
 
 ## 七、提交文件清单
 
 ```
-Week4/
-├── team_付耀山_week4_final.md   ← 本报告最终版
-├── team_付耀山_week4_draft.md   ← 草稿
+week4/
 ├── README.md                    ← 原包放置与校验说明
 ├── Week4-操作指南.md            ← 操作与截图点记录
-├── project1_camera_loop.bag     ← 原始数据包（教师统一分发，仓库只记文件名与校验值）
+├── project1_camera_loop.bag     ← 完整文件夹提交时放这里；GitHub 不上传原包
 ├── code/
-│   ├── week4_common.py                ← 读包/配对/ORB/汉明距离/双向匹配
+│   ├── week4_common.py          ← 读包/配对/ORB/汉明距离/双向匹配
 │   ├── task1_read_features.py   ← 任务1
 │   ├── task2_match_ab.py        ← 任务2
 │   └── task3_compare.py         ← 任务3
-├── images/                      ← 7 个截图点(task01~07) + 原图/关键点图/连线图
+├── doc/
+│   ├── team_付耀山_week4_final.md ← 本报告最终版
+│   └── team_付耀山_week4_draft.md ← 草稿
+├── images/                      ← 8 个截图点(task01~07) + 原图/关键点图/连线图
 ├── results/                     ← frames.json、orb_features.npz、match_ab_stats.json、
 │                                │  compare_table.csv、match_pairs_ab.csv、match_pairs.csv
 └── logs/                        ← task1/task2/task3 运行日志

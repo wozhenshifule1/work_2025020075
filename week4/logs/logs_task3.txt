@@ -1,8 +1,0 @@
-[1] 间隔对照（固定A，B换C，ORB参数不变）:
-    A-B 相差12帧: 候选=996 保留=508 保留率=0.5100 位移中位数=7.755px
-    A-C 相差37帧: 候选=996 保留=428 保留率=0.4297 位移中位数=14.527px
-[2] 已输出 match_ac_after.png
-[3] 已输出 match_pairs_ab.csv / match_pairs.csv
-[4] 读回核对 A-B: idx=(2,88) hamming=25 独立=25 一致=True 像素一致=True
-    读回核对 A-C: idx=(1,199) hamming=19 独立=19 一致=True 像素一致=True
-[说明] 本机 Ubuntu 20.04 / OpenCV 4.2.0 / NumPy 1.17.4 实测

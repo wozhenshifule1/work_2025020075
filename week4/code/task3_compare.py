@@ -87,7 +87,8 @@ def main():
         with open(resdir / path, encoding='utf-8') as f:
             row = next(csv.DictReader(f))
         i, j = int(row['idx_a']), int(row['idx_b'])
-        d = hamming(des_a[i], pts_b and z['des_' + ('B' if name == 'A-B' else 'C')][j])
+        des_b_row = z['des_B' if name == 'A-B' else 'des_C']
+        d = hamming(des_a[i], des_b_row[j])
         ok = (abs(float(row['u_a']) - pts_a[i][0]) < 0.01
               and int(row['hamming']) == d)
         print('%s 读回核对: idx=(%d,%d) hamming=%d 独立=%d %s'

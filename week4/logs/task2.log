@@ -1,0 +1,4 @@
+候选数=996  保留数=508  剔除数=488  保留率=0.5100
+保留样例: A[2] -> B[88] -> A[2]  距离=25 独立核对=25 OK
+剔除样例: A[0] -> B[127] -> A[13]  距离=30 独立核对=30 OK
+已保存 images/match_ab_before.png、after.png、results/match_ab_stats.json

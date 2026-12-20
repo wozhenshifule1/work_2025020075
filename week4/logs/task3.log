@@ -1,0 +1,5 @@
+A-B: 候选=996 保留=508 保留率=0.5100 位移中位数=7.75px
+A-C: 候选=996 保留=428 保留率=0.4297 位移中位数=14.53px
+A-B 读回核对: idx=(2,88) hamming=25 独立=25 OK
+A-C 读回核对: idx=(1,199) hamming=19 独立=19 OK
+已保存 images/match_ac_after.png、results/compare_table.csv、match_pairs_ab.csv、match_pairs.csv

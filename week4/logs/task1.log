@@ -1,0 +1,7 @@
+image0 消息数=1248  camera_info=1249
+配对成功=1248  （丢弃无对应的图像 0）
+A: frame=162 stamp=1797413041316726882 size=640x480 keypoints=996
+B: frame=174 stamp=1797413042288473581 size=640x480 keypoints=984
+C: frame=199 stamp=1797413044307722123 size=640x480 keypoints=954
+已保存 results/frames.json 与 results/orb_features.npz
+核对示例 A[0]: 像素= [568.0, 315.0] 描述子前8位= [198, 205, 120, 242, 230, 168, 222, 228]
